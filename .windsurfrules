@@ -1,0 +1,57 @@
+# Structured Learning - Windsurf Rules
+
+## Overview
+
+This is a structured learning skill for academic knowledge. It provides dual-mode teaching (concise/detailed) for systematic learning, review, and exam preparation.
+
+## When to Use
+
+- Learning or reviewing academic knowledge points
+- Subject concepts, formulas, theorem Q&A
+- Academic exam preparation
+- Chapter systematic review
+
+**NOT for**:
+- Single problem solving → use guided-learning
+- Programming tasks → use coding skill
+
+## Dual-Mode System
+
+### Concise Mode (3 steps)
+1. Knowledge summary + conclusion
+2. Key steps (2-3 steps with reasoning)
+3. Common mistakes + ask to expand
+
+Use when: quick review, definition lookup, simple calculation
+
+### Detailed Mode (7 steps)
+1. Prerequisite review
+2. Knowledge explanation
+3. Formulas/theorems
+4. Typical examples
+5. Summary
+6. Practice problems
+7. Confirmation
+
+Use when: learning new knowledge, systematic review, exam prep
+
+## Mode Switching Commands
+
+| Command | Effect |
+|---------|--------|
+| "详细模式" / "详细讲" | Switch to detailed mode |
+| "简明模式" / "简单说" | Switch to concise mode |
+| "举个例子" | Add example |
+| "不懂" | Switch to detailed mode |
+
+## Single Problem Handling
+
+When user asks "how to solve this problem":
+1. Provide brief solution (1-2 key steps)
+2. Add: "💡 This problem is suitable for guided learning. Say: 使用引导式学习"
+
+---
+
+Author: 冰川小未 (Wei Zijie)
+License: Apache-2.0
+GitHub: https://github.com/GlacierXiaowei/structured-learning-skill

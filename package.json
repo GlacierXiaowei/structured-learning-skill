@@ -1,0 +1,44 @@
+{
+  "name": "structured-learning-skill",
+  "version": "1.0.0",
+  "description": "The first AI teaching skill with dual-mode switching. Concise mode for quick review, detailed 7-step mode for systematic learning.",
+  "main": "SKILL.md",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "CHANGELOG.md",
+    ".cursor/rules/structured-learning.mdc",
+    ".windsurfrules",
+    ".github/copilot-instructions.md"
+  ],
+  "keywords": [
+    "ai",
+    "skill",
+    "learning",
+    "teaching",
+    "claude",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "education",
+    "academic",
+    "dual-mode",
+    "structured-learning"
+  ],
+  "author": "冰川小未 (Wei Zijie) <glacierxiaowei@gmail.com>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GlacierXiaowei/structured-learning-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GlacierXiaowei/structured-learning-skill/issues"
+  },
+  "homepage": "https://github.com/GlacierXiaowei/structured-learning-skill#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
