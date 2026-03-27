@@ -39,11 +39,19 @@ npx skills add glacierxiaowei/structured-learning
 
 ### Cursor
 
-```bash
-# Create cursor rules directory
-mkdir -p .cursor/rules
+**Method 1: Import from GitHub (Recommended)**
 
-# Download the skill
+1. Open Cursor Settings → `Rules, Commands`
+2. Click `+ Add Rule` → `Remote Rule (Github)`
+3. Paste the URL:
+   ```
+   https://github.com/GlacierXiaowei/structured-learning-skill
+   ```
+
+**Method 2: Command Line**
+
+```bash
+mkdir -p .cursor/rules
 curl -o .cursor/rules/structured-learning.mdc https://raw.githubusercontent.com/GlacierXiaowei/structured-learning-skill/main/.cursor/rules/structured-learning.mdc
 ```
 
